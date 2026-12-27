@@ -13,6 +13,38 @@ English | [中文](README.md)
 
 </div>
 
+> [!NOTE]
+> ## Install
+>
+> <img align="right" width="150" src="docs/fdroid-qr.png" alt="QR code: add the F-Droid repository">
+>
+> ### [F-Droid](https://fdroid.link/#https://fdroid.minopia.de/fdroid/repo?fingerprint=6F9F2C2D1C3961C60CDD524F8C23538EE2D1455379D4BD7A6E6CF527E416C949) (recommended)
+>
+> Scan the code or [open this link](https://fdroid.link/#https://fdroid.minopia.de/fdroid/repo?fingerprint=6F9F2C2D1C3961C60CDD524F8C23538EE2D1455379D4BD7A6E6CF527E416C949) on your device, tap **Add repository**, then install **AutoGLM For Android**. F-Droid tells you about updates.
+>
+> ### [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Bluscream/AutoGLM-For-Android)
+>
+> [Add AutoGLM For Android](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Bluscream/AutoGLM-For-Android) to get updates straight from GitHub.
+>
+> ### [APK](https://github.com/Bluscream/AutoGLM-For-Android/releases/latest)
+>
+> Download `AutoGLM-<version>-release.apk`, or the smaller `arm64-v8a` file for most phones. Open it and allow installing from that source. You have to update it yourself.
+>
+> This is a modified version, not the original by Luokavin. If Android refuses to install it, uninstall the original first.
+>
+> <details>
+> <summary>Add the F-Droid repository by hand</summary>
+>
+> In F-Droid, open the repository list, tap **+** and enter `fdroid.minopia.de`. The fingerprint must match:
+>
+> ```
+> 6F9F2C2D1C3961C60CDD524F8C23538EE2D1455379D4BD7A6E6CF527E416C949
+> ```
+>
+> This is the developer's own repository, not the official F-Droid one. It also has Bluscream's other apps.
+>
+> </details>
+
 ## 📸 Screenshots
 
 <table>
@@ -135,7 +167,7 @@ Shizuku is the core dependency of this app, used to perform screen clicks, swipe
 
 ### Step 2: Install AutoGLM For Android
 
-1. Download the latest APK from [Releases Page](https://github.com/Luokavin/AutoGLM-For-Android/releases)
+1. Download the latest APK from [Releases Page](https://github.com/Bluscream/AutoGLM-For-Android/releases)
 2. Install the APK and open the app
 
 ### Step 3: Grant Required Permissions

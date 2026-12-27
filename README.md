@@ -13,6 +13,38 @@
 
 </div>
 
+> [!NOTE]
+> ## 安装
+>
+> <img align="right" width="150" src="docs/fdroid-qr.png" alt="二维码：添加 F-Droid 软件源">
+>
+> ### [F-Droid](https://fdroid.link/#https://fdroid.minopia.de/fdroid/repo?fingerprint=6F9F2C2D1C3961C60CDD524F8C23538EE2D1455379D4BD7A6E6CF527E416C949)（推荐）
+>
+> 在手机上扫描二维码或[打开此链接](https://fdroid.link/#https://fdroid.minopia.de/fdroid/repo?fingerprint=6F9F2C2D1C3961C60CDD524F8C23538EE2D1455379D4BD7A6E6CF527E416C949)，点击 **Add repository**（添加软件源），然后安装 **AutoGLM For Android**。有新版本时 F-Droid 会提醒你。
+>
+> ### [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Bluscream/AutoGLM-For-Android)
+>
+> [添加 AutoGLM For Android](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Bluscream/AutoGLM-For-Android)，直接从 GitHub 获取更新。
+>
+> ### [APK](https://github.com/Bluscream/AutoGLM-For-Android/releases/latest)
+>
+> 下载 `AutoGLM-<版本>-release.apk`，大多数手机也可以使用体积更小的 `arm64-v8a` 版本。打开文件并允许从该来源安装。更新需要手动安装。
+>
+> 这是修改版，不是 Luokavin 的原版。如果无法安装，请先卸载原版。
+>
+> <details>
+> <summary>手动添加 F-Droid 软件源</summary>
+>
+> 在 F-Droid 中打开软件源列表，点击 **+** 并输入 `fdroid.minopia.de`。指纹必须一致：
+>
+> ```
+> 6F9F2C2D1C3961C60CDD524F8C23538EE2D1455379D4BD7A6E6CF527E416C949
+> ```
+>
+> 这是开发者自己的软件源，不是 F-Droid 官方软件源。其中还有 Bluscream 的其他应用。
+>
+> </details>
+
 ## 📸 应用截图
 
 <table>
@@ -135,7 +167,7 @@ Shizuku 是本应用的核心依赖，用于执行屏幕点击、滑动等操作
 
 ### 第二步：安装 AutoGLM For Android
 
-1. 从 [Releases 页面](https://github.com/Luokavin/AutoGLM-For-Android/releases) 下载最新 APK
+1. 从 [Releases 页面](https://github.com/Bluscream/AutoGLM-For-Android/releases) 下载最新 APK
 2. 安装 APK 并打开应用
 
 ### 第三步：授予必要权限
